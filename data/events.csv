@@ -1,4 +1,0 @@
-source,event_id,event_type,occurred_at,payload_hash,payload,received_at,status
-partner_a,evt_001,user.updated,2026-01-15T12:34:56Z,6a19bdf05ac264cd7f91f7012d32e598bb874086b136ad980ca429d15c57cd88,"{""user_id"": 42, ""name"": ""Alice""}",2026-04-22T08:34:23Z,ok
-partner_burst,evt_burst_001,order.placed,2026-01-15T13:00:00Z,9cc726bcc6df90585396660ea53075356014348f6d1c7ea141423fde5eee543b,"{""order_id"": 9999}",2026-04-22T08:34:23Z,ok
-partner_a,evt_123,user.updated,2026-01-15T12:34:56Z,6a19bdf05ac264cd7f91f7012d32e598bb874086b136ad980ca429d15c57cd88,"{""user_id"": 42, ""name"": ""Alice""}",2026-04-22T08:52:05Z,ok
